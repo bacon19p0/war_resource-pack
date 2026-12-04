@@ -6,8 +6,8 @@
 
 **[NationWar-ResourcePack.zip 받기](https://github.com/bacon19p0/war_resource-pack/raw/main/NationWar-ResourcePack.zip)**
 
-- 플러그인 버전: 12.4.0
-- SHA-1: `59acec6e13c722e56e729cf89f1198bd85c2982d`
+- 플러그인 버전: 12.11.0
+- SHA-1: `f3dd37ad33a0e05756a2a5115ba98ee9ed185ba5`
 
 ## 넣는 법 (직접 쓰는 경우)
 
